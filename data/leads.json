@@ -4,35 +4,35 @@
   "generated_at": "2026-06-15",
   "framework": "v5.4.0 (county-side aggregate; framework engine stages deferred)",
   "summary": {
-    "total_leads": 704,
-    "callable_now": 110,
+    "total_leads": 710,
+    "callable_now": 113,
     "by_resolution": {
-      "RESOLVED": 110,
-      "UNRESOLVED": 397,
-      "REVIEW_REQUIRED": 197
+      "RESOLVED": 113,
+      "UNRESOLVED": 410,
+      "REVIEW_REQUIRED": 187
     },
     "by_confidence": {
-      "Confirmed": 576,
-      "Possible": 128
+      "Confirmed": 575,
+      "Possible": 135
     },
     "by_signal": {
       "Tax Sale Certificate": 108,
-      "Foreclosure": 61,
+      "Foreclosure": 67,
       "State Tax Lien": 37,
       "Eviction": 60,
+      "Federal Tax Lien": 11,
       "Probate": 120,
-      "Federal Tax Lien": 7,
       "Lis Pendens": 33,
-      "Construction Lien": 66,
+      "Construction Lien": 62,
       "Civil Judgment": 212
     },
     "by_source": {
       "tax_collector": 108,
-      "sheriff_sales": 7,
+      "sheriff_sales": 11,
       "clerk_official_records": 355,
       "court_eviction": 60,
       "court_probate": 120,
-      "court_civil": 54
+      "court_civil": 56
     }
   },
   "leads": [
@@ -420,6 +420,48 @@
         "tax_collector"
       ],
       "evidence_count": 30,
+      "lead_status": "APPROVED_FOR_DASHBOARD"
+    },
+    {
+      "lead_id": "lead_bf33b0f97eab",
+      "owner_name": "CHRISTIE, ROBERT G",
+      "owner_type": "INDIVIDUAL",
+      "primary_owner": "CHRISTIE, ROBERT G",
+      "additional_owners": [],
+      "parcel_id": "5057620493",
+      "situs_address": "3594 LAKE BAYSHORE DR",
+      "just_value": 77398.0,
+      "mailing": null,
+      "tax_due": null,
+      "year_built": 1980,
+      "signals": [
+        {
+          "type": "Foreclosure",
+          "count": 1,
+          "sources": [
+            "sheriff_sales"
+          ],
+          "proof_urls": [
+            "https://manatee.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=06/24/2026"
+          ],
+          "date_range": [
+            "2026-06-24",
+            "2026-06-24"
+          ]
+        }
+      ],
+      "signal_types": [
+        "Foreclosure"
+      ],
+      "parcel_resolution_status": "RESOLVED",
+      "enrichment_status": "ENRICHED",
+      "confidence": "Confirmed",
+      "review_reason": null,
+      "filer_entity": null,
+      "source_ids": [
+        "sheriff_sales"
+      ],
+      "evidence_count": 7,
       "lead_status": "APPROVED_FOR_DASHBOARD"
     },
     {
@@ -1068,50 +1110,6 @@
         "tax_collector"
       ],
       "evidence_count": 18,
-      "lead_status": "APPROVED_FOR_DASHBOARD"
-    },
-    {
-      "lead_id": "lead_a20561453af4",
-      "owner_name": "GODOY, BENJAMIN LADISLAO",
-      "owner_type": "INDIVIDUAL",
-      "primary_owner": "GODOY, BENJAMIN LADISLAO",
-      "additional_owners": [
-        "GODOY, MAYRA ALEJANDRA"
-      ],
-      "parcel_id": "3918501051",
-      "situs_address": "6802 ARBOR OAKS DR",
-      "just_value": 362709.0,
-      "mailing": null,
-      "tax_due": null,
-      "year_built": 1990,
-      "signals": [
-        {
-          "type": "Foreclosure",
-          "count": 1,
-          "sources": [
-            "sheriff_sales"
-          ],
-          "proof_urls": [
-            "https://manatee.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=06/23/2026"
-          ],
-          "date_range": [
-            "2026-06-23",
-            "2026-06-23"
-          ]
-        }
-      ],
-      "signal_types": [
-        "Foreclosure"
-      ],
-      "parcel_resolution_status": "RESOLVED",
-      "enrichment_status": "ENRICHED",
-      "confidence": "Confirmed",
-      "review_reason": null,
-      "filer_entity": null,
-      "source_ids": [
-        "sheriff_sales"
-      ],
-      "evidence_count": 7,
       "lead_status": "APPROVED_FOR_DASHBOARD"
     },
     {
@@ -2689,6 +2687,48 @@
       "lead_status": "APPROVED_FOR_DASHBOARD"
     },
     {
+      "lead_id": "lead_fe5f5e0f04e9",
+      "owner_name": "MCKNIGHT, DANIELLE SHARRE",
+      "owner_type": "INDIVIDUAL",
+      "primary_owner": "MCKNIGHT, DANIELLE SHARRE",
+      "additional_owners": [],
+      "parcel_id": "6589100004",
+      "situs_address": "714 MAGELLAN DR",
+      "just_value": 361506.0,
+      "mailing": null,
+      "tax_due": null,
+      "year_built": 1957,
+      "signals": [
+        {
+          "type": "Foreclosure",
+          "count": 1,
+          "sources": [
+            "sheriff_sales"
+          ],
+          "proof_urls": [
+            "https://manatee.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=06/24/2026"
+          ],
+          "date_range": [
+            "2026-06-24",
+            "2026-06-24"
+          ]
+        }
+      ],
+      "signal_types": [
+        "Foreclosure"
+      ],
+      "parcel_resolution_status": "RESOLVED",
+      "enrichment_status": "ENRICHED",
+      "confidence": "Confirmed",
+      "review_reason": null,
+      "filer_entity": null,
+      "source_ids": [
+        "sheriff_sales"
+      ],
+      "evidence_count": 7,
+      "lead_status": "APPROVED_FOR_DASHBOARD"
+    },
+    {
       "lead_id": "lead_0333317137e9",
       "owner_name": "MILAZZO, PETE",
       "owner_type": "INDIVIDUAL",
@@ -3236,6 +3276,90 @@
         "tax_collector"
       ],
       "evidence_count": 30,
+      "lead_status": "APPROVED_FOR_DASHBOARD"
+    },
+    {
+      "lead_id": "lead_b48e7aefc2dd",
+      "owner_name": "PRESHA, ALEXANDER L",
+      "owner_type": "INDIVIDUAL",
+      "primary_owner": "PRESHA, ALEXANDER L",
+      "additional_owners": [],
+      "parcel_id": "1353900853",
+      "situs_address": "914 27TH ST E",
+      "just_value": 389700.0,
+      "mailing": null,
+      "tax_due": null,
+      "year_built": 1981,
+      "signals": [
+        {
+          "type": "Foreclosure",
+          "count": 1,
+          "sources": [
+            "sheriff_sales"
+          ],
+          "proof_urls": [
+            "https://manatee.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=06/24/2026"
+          ],
+          "date_range": [
+            "2026-06-24",
+            "2026-06-24"
+          ]
+        }
+      ],
+      "signal_types": [
+        "Foreclosure"
+      ],
+      "parcel_resolution_status": "RESOLVED",
+      "enrichment_status": "ENRICHED",
+      "confidence": "Confirmed",
+      "review_reason": null,
+      "filer_entity": null,
+      "source_ids": [
+        "sheriff_sales"
+      ],
+      "evidence_count": 7,
+      "lead_status": "APPROVED_FOR_DASHBOARD"
+    },
+    {
+      "lead_id": "lead_77abbd683fea",
+      "owner_name": "PRESUME, HUDSON",
+      "owner_type": "INDIVIDUAL",
+      "primary_owner": "PRESUME, HUDSON",
+      "additional_owners": [],
+      "parcel_id": "512936809",
+      "situs_address": "2813 EDGEWOOD DR",
+      "just_value": 350329.0,
+      "mailing": null,
+      "tax_due": null,
+      "year_built": 2021,
+      "signals": [
+        {
+          "type": "Foreclosure",
+          "count": 1,
+          "sources": [
+            "sheriff_sales"
+          ],
+          "proof_urls": [
+            "https://manatee.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=06/24/2026"
+          ],
+          "date_range": [
+            "2026-06-24",
+            "2026-06-24"
+          ]
+        }
+      ],
+      "signal_types": [
+        "Foreclosure"
+      ],
+      "parcel_resolution_status": "RESOLVED",
+      "enrichment_status": "ENRICHED",
+      "confidence": "Confirmed",
+      "review_reason": null,
+      "filer_entity": null,
+      "source_ids": [
+        "sheriff_sales"
+      ],
+      "evidence_count": 7,
       "lead_status": "APPROVED_FOR_DASHBOARD"
     },
     {
@@ -4895,6 +5019,48 @@
       "lead_status": "APPROVED_FOR_DASHBOARD"
     },
     {
+      "lead_id": "lead_932e54040f71",
+      "owner_name": "A E ARANTES DE",
+      "owner_type": "INDIVIDUAL",
+      "primary_owner": "A E ARANTES DE",
+      "additional_owners": [],
+      "parcel_id": null,
+      "situs_address": null,
+      "just_value": null,
+      "mailing": null,
+      "tax_due": null,
+      "year_built": null,
+      "signals": [
+        {
+          "type": "Federal Tax Lien",
+          "count": 1,
+          "sources": [
+            "clerk_official_records"
+          ],
+          "proof_urls": [
+            "https://records.manateeclerk.com/OfficialRecords/Search/InstrumentType/16/2026-06-01/2026-06-13/1/50"
+          ],
+          "date_range": [
+            "2026-06-10",
+            "2026-06-10"
+          ]
+        }
+      ],
+      "signal_types": [
+        "Federal Tax Lien"
+      ],
+      "parcel_resolution_status": "UNRESOLVED",
+      "enrichment_status": "UNENRICHED",
+      "confidence": "Confirmed",
+      "review_reason": null,
+      "filer_entity": "INTERNAL REVENUE SERVICE",
+      "source_ids": [
+        "clerk_official_records"
+      ],
+      "evidence_count": 5,
+      "lead_status": "APPROVED_FOR_DASHBOARD"
+    },
+    {
       "lead_id": "lead_07e1ebd87db2",
       "owner_name": "AARON BALDWIN-SOUTAS Mailing Address: 5505 LOS ROBLES CT PALMETTO FL 34221 Physical Address: 5505 LOS ROBLES CT PALMETTO FL 34221",
       "owner_type": "INDIVIDUAL",
@@ -5905,6 +6071,48 @@
       "confidence": "Confirmed",
       "review_reason": null,
       "filer_entity": "FLORIDA DEPARTMENT OF REVENUE",
+      "source_ids": [
+        "clerk_official_records"
+      ],
+      "evidence_count": 5,
+      "lead_status": "APPROVED_FOR_DASHBOARD"
+    },
+    {
+      "lead_id": "lead_fc232849c79c",
+      "owner_name": "BLAIS STEVEN",
+      "owner_type": "INDIVIDUAL",
+      "primary_owner": "BLAIS STEVEN",
+      "additional_owners": [],
+      "parcel_id": null,
+      "situs_address": null,
+      "just_value": null,
+      "mailing": null,
+      "tax_due": null,
+      "year_built": null,
+      "signals": [
+        {
+          "type": "Federal Tax Lien",
+          "count": 1,
+          "sources": [
+            "clerk_official_records"
+          ],
+          "proof_urls": [
+            "https://records.manateeclerk.com/OfficialRecords/Search/InstrumentType/16/2026-06-01/2026-06-13/1/50"
+          ],
+          "date_range": [
+            "2026-06-10",
+            "2026-06-10"
+          ]
+        }
+      ],
+      "signal_types": [
+        "Federal Tax Lien"
+      ],
+      "parcel_resolution_status": "UNRESOLVED",
+      "enrichment_status": "UNENRICHED",
+      "confidence": "Confirmed",
+      "review_reason": null,
+      "filer_entity": "INTERNAL REVENUE SERVICE",
       "source_ids": [
         "clerk_official_records"
       ],
@@ -8274,6 +8482,48 @@
       "lead_status": "APPROVED_FOR_DASHBOARD"
     },
     {
+      "lead_id": "lead_1df90316223c",
+      "owner_name": "FLEISHMAN HICKS LISA",
+      "owner_type": "INDIVIDUAL",
+      "primary_owner": "FLEISHMAN HICKS LISA",
+      "additional_owners": [],
+      "parcel_id": null,
+      "situs_address": null,
+      "just_value": null,
+      "mailing": null,
+      "tax_due": null,
+      "year_built": null,
+      "signals": [
+        {
+          "type": "Federal Tax Lien",
+          "count": 1,
+          "sources": [
+            "clerk_official_records"
+          ],
+          "proof_urls": [
+            "https://records.manateeclerk.com/OfficialRecords/Search/InstrumentType/16/2026-06-01/2026-06-13/1/50"
+          ],
+          "date_range": [
+            "2026-06-10",
+            "2026-06-10"
+          ]
+        }
+      ],
+      "signal_types": [
+        "Federal Tax Lien"
+      ],
+      "parcel_resolution_status": "UNRESOLVED",
+      "enrichment_status": "UNENRICHED",
+      "confidence": "Confirmed",
+      "review_reason": null,
+      "filer_entity": "INTERNAL REVENUE SERVICE",
+      "source_ids": [
+        "clerk_official_records"
+      ],
+      "evidence_count": 5,
+      "lead_status": "APPROVED_FOR_DASHBOARD"
+    },
+    {
       "lead_id": "lead_2288a26bcb5e",
       "owner_name": "FLEMING, NANCY JANE",
       "owner_type": "ESTATE",
@@ -8550,8 +8800,8 @@
             "https://records.manateeclerk.com/CourtRecords/Search/ForeclosureSales"
           ],
           "date_range": [
-            null,
-            null
+            "2026-05-20",
+            "2026-05-20"
           ]
         }
       ],
@@ -9334,6 +9584,48 @@
       "lead_status": "APPROVED_FOR_DASHBOARD"
     },
     {
+      "lead_id": "lead_8aaeee559ab0",
+      "owner_name": "HARTMAN CYNTHIA C",
+      "owner_type": "INDIVIDUAL",
+      "primary_owner": "HARTMAN CYNTHIA C",
+      "additional_owners": [],
+      "parcel_id": null,
+      "situs_address": null,
+      "just_value": null,
+      "mailing": null,
+      "tax_due": null,
+      "year_built": null,
+      "signals": [
+        {
+          "type": "Federal Tax Lien",
+          "count": 1,
+          "sources": [
+            "clerk_official_records"
+          ],
+          "proof_urls": [
+            "https://records.manateeclerk.com/OfficialRecords/Search/InstrumentType/16/2026-06-01/2026-06-13/1/50"
+          ],
+          "date_range": [
+            "2026-06-10",
+            "2026-06-10"
+          ]
+        }
+      ],
+      "signal_types": [
+        "Federal Tax Lien"
+      ],
+      "parcel_resolution_status": "UNRESOLVED",
+      "enrichment_status": "UNENRICHED",
+      "confidence": "Confirmed",
+      "review_reason": null,
+      "filer_entity": "INTERNAL REVENUE SERVICE",
+      "source_ids": [
+        "clerk_official_records"
+      ],
+      "evidence_count": 5,
+      "lead_status": "APPROVED_FOR_DASHBOARD"
+    },
+    {
       "lead_id": "lead_00241421dc46",
       "owner_name": "HAUS BRANDS, LLC",
       "owner_type": "ENTITY",
@@ -10094,6 +10386,51 @@
       "lead_status": "APPROVED_FOR_DASHBOARD"
     },
     {
+      "lead_id": "lead_e5da6ad6a6d1",
+      "owner_name": "JAMES M HEYWARD",
+      "owner_type": "INDIVIDUAL",
+      "primary_owner": "JAMES M HEYWARD",
+      "additional_owners": [
+        "HOLLI HARDEN",
+        "RYAN HARDEN"
+      ],
+      "parcel_id": null,
+      "situs_address": null,
+      "just_value": null,
+      "mailing": null,
+      "tax_due": null,
+      "year_built": null,
+      "signals": [
+        {
+          "type": "Foreclosure",
+          "count": 1,
+          "sources": [
+            "court_civil"
+          ],
+          "proof_urls": [
+            "https://records.manateeclerk.com/CourtRecords/Search/ForeclosureSales"
+          ],
+          "date_range": [
+            "2026-06-12",
+            "2026-06-12"
+          ]
+        }
+      ],
+      "signal_types": [
+        "Foreclosure"
+      ],
+      "parcel_resolution_status": "UNRESOLVED",
+      "enrichment_status": "UNENRICHED",
+      "confidence": "Confirmed",
+      "review_reason": null,
+      "filer_entity": "US BANK NATIONAL ASSOCIATION",
+      "source_ids": [
+        "court_civil"
+      ],
+      "evidence_count": 5,
+      "lead_status": "APPROVED_FOR_DASHBOARD"
+    },
+    {
       "lead_id": "lead_96e612b4fd58",
       "owner_name": "JAMES M. PACHENCE",
       "owner_type": "INDIVIDUAL",
@@ -10475,6 +10812,50 @@
         "court_probate"
       ],
       "evidence_count": 4,
+      "lead_status": "APPROVED_FOR_DASHBOARD"
+    },
+    {
+      "lead_id": "lead_0a9c9d23e8f0",
+      "owner_name": "KARLA SARSEKEY Dismissed: 12/14/2020",
+      "owner_type": "INDIVIDUAL",
+      "primary_owner": "KARLA SARSEKEY Dismissed: 12/14/2020",
+      "additional_owners": [
+        "ABAY SARSEKEY"
+      ],
+      "parcel_id": null,
+      "situs_address": null,
+      "just_value": null,
+      "mailing": null,
+      "tax_due": null,
+      "year_built": null,
+      "signals": [
+        {
+          "type": "Foreclosure",
+          "count": 1,
+          "sources": [
+            "court_civil"
+          ],
+          "proof_urls": [
+            "https://records.manateeclerk.com/CourtRecords/Search/ForeclosureSales"
+          ],
+          "date_range": [
+            null,
+            null
+          ]
+        }
+      ],
+      "signal_types": [
+        "Foreclosure"
+      ],
+      "parcel_resolution_status": "UNRESOLVED",
+      "enrichment_status": "UNENRICHED",
+      "confidence": "Confirmed",
+      "review_reason": null,
+      "filer_entity": "VALSINA FOUNDATION",
+      "source_ids": [
+        "court_civil"
+      ],
+      "evidence_count": 5,
       "lead_status": "APPROVED_FOR_DASHBOARD"
     },
     {
@@ -17482,6 +17863,48 @@
       "lead_status": "APPROVED_FOR_DASHBOARD"
     },
     {
+      "lead_id": "lead_c24334112836",
+      "owner_name": "DEAN KATIE",
+      "owner_type": "INDIVIDUAL",
+      "primary_owner": "DEAN KATIE",
+      "additional_owners": [],
+      "parcel_id": null,
+      "situs_address": null,
+      "just_value": null,
+      "mailing": null,
+      "tax_due": null,
+      "year_built": null,
+      "signals": [
+        {
+          "type": "Civil Judgment",
+          "count": 1,
+          "sources": [
+            "clerk_official_records"
+          ],
+          "proof_urls": [
+            "https://records.manateeclerk.com/OfficialRecords/Search/InstrumentType/7/2026-06-01/2026-06-13/1/50"
+          ],
+          "date_range": [
+            "2026-06-09",
+            "2026-06-09"
+          ]
+        }
+      ],
+      "signal_types": [
+        "Civil Judgment"
+      ],
+      "parcel_resolution_status": "UNRESOLVED",
+      "enrichment_status": "UNENRICHED",
+      "confidence": "Possible",
+      "review_reason": null,
+      "filer_entity": null,
+      "source_ids": [
+        "clerk_official_records"
+      ],
+      "evidence_count": 5,
+      "lead_status": "APPROVED_FOR_DASHBOARD"
+    },
+    {
       "lead_id": "lead_c1b74ffee873",
       "owner_name": "DELEON MELISSA",
       "owner_type": "INDIVIDUAL",
@@ -17637,6 +18060,48 @@
       ],
       "signal_types": [
         "Construction Lien"
+      ],
+      "parcel_resolution_status": "UNRESOLVED",
+      "enrichment_status": "UNENRICHED",
+      "confidence": "Possible",
+      "review_reason": null,
+      "filer_entity": null,
+      "source_ids": [
+        "clerk_official_records"
+      ],
+      "evidence_count": 5,
+      "lead_status": "APPROVED_FOR_DASHBOARD"
+    },
+    {
+      "lead_id": "lead_4dea48662b37",
+      "owner_name": "DUMONT CHERYL",
+      "owner_type": "INDIVIDUAL",
+      "primary_owner": "DUMONT CHERYL",
+      "additional_owners": [],
+      "parcel_id": null,
+      "situs_address": null,
+      "just_value": null,
+      "mailing": null,
+      "tax_due": null,
+      "year_built": null,
+      "signals": [
+        {
+          "type": "Lis Pendens",
+          "count": 1,
+          "sources": [
+            "clerk_official_records"
+          ],
+          "proof_urls": [
+            "https://records.manateeclerk.com/OfficialRecords/Search/InstrumentType/17/2026-06-01/2026-06-13/1/50"
+          ],
+          "date_range": [
+            "2026-06-09",
+            "2026-06-09"
+          ]
+        }
+      ],
+      "signal_types": [
+        "Lis Pendens"
       ],
       "parcel_resolution_status": "UNRESOLVED",
       "enrichment_status": "UNENRICHED",
@@ -18147,6 +18612,48 @@
       "confidence": "Possible",
       "review_reason": null,
       "filer_entity": "SUMMERFIELD RIVERWALK VILLAGE ASSOCIATION INC",
+      "source_ids": [
+        "clerk_official_records"
+      ],
+      "evidence_count": 5,
+      "lead_status": "APPROVED_FOR_DASHBOARD"
+    },
+    {
+      "lead_id": "lead_3b6ed4c09bc3",
+      "owner_name": "GINGELL CARISSA R",
+      "owner_type": "INDIVIDUAL",
+      "primary_owner": "GINGELL CARISSA R",
+      "additional_owners": [],
+      "parcel_id": null,
+      "situs_address": null,
+      "just_value": null,
+      "mailing": null,
+      "tax_due": null,
+      "year_built": null,
+      "signals": [
+        {
+          "type": "Lis Pendens",
+          "count": 1,
+          "sources": [
+            "clerk_official_records"
+          ],
+          "proof_urls": [
+            "https://records.manateeclerk.com/OfficialRecords/Search/InstrumentType/17/2026-06-01/2026-06-13/1/50"
+          ],
+          "date_range": [
+            "2026-06-09",
+            "2026-06-09"
+          ]
+        }
+      ],
+      "signal_types": [
+        "Lis Pendens"
+      ],
+      "parcel_resolution_status": "UNRESOLVED",
+      "enrichment_status": "UNENRICHED",
+      "confidence": "Possible",
+      "review_reason": null,
+      "filer_entity": "OAKHURST COMMUNITY ASSOCIATION INC",
       "source_ids": [
         "clerk_official_records"
       ],
@@ -20130,6 +20637,48 @@
       "lead_status": "APPROVED_FOR_DASHBOARD"
     },
     {
+      "lead_id": "lead_b3ab1058fcb6",
+      "owner_name": "PIECHOCKI PRZEMYSLAW E",
+      "owner_type": "INDIVIDUAL",
+      "primary_owner": "PIECHOCKI PRZEMYSLAW E",
+      "additional_owners": [],
+      "parcel_id": null,
+      "situs_address": null,
+      "just_value": null,
+      "mailing": null,
+      "tax_due": null,
+      "year_built": null,
+      "signals": [
+        {
+          "type": "Civil Judgment",
+          "count": 1,
+          "sources": [
+            "clerk_official_records"
+          ],
+          "proof_urls": [
+            "https://records.manateeclerk.com/OfficialRecords/Search/InstrumentType/7/2026-06-01/2026-06-13/1/50"
+          ],
+          "date_range": [
+            "2026-06-09",
+            "2026-06-09"
+          ]
+        }
+      ],
+      "signal_types": [
+        "Civil Judgment"
+      ],
+      "parcel_resolution_status": "UNRESOLVED",
+      "enrichment_status": "UNENRICHED",
+      "confidence": "Possible",
+      "review_reason": null,
+      "filer_entity": null,
+      "source_ids": [
+        "clerk_official_records"
+      ],
+      "evidence_count": 5,
+      "lead_status": "APPROVED_FOR_DASHBOARD"
+    },
+    {
       "lead_id": "lead_15d350e9d9ae",
       "owner_name": "PIERRE RHONDA",
       "owner_type": "INDIVIDUAL",
@@ -20845,6 +21394,48 @@
       "lead_status": "APPROVED_FOR_DASHBOARD"
     },
     {
+      "lead_id": "lead_3d95108ec7ca",
+      "owner_name": "SRMRR LLC",
+      "owner_type": "ENTITY",
+      "primary_owner": "SRMRR LLC",
+      "additional_owners": [],
+      "parcel_id": null,
+      "situs_address": null,
+      "just_value": null,
+      "mailing": null,
+      "tax_due": null,
+      "year_built": null,
+      "signals": [
+        {
+          "type": "Construction Lien",
+          "count": 1,
+          "sources": [
+            "clerk_official_records"
+          ],
+          "proof_urls": [
+            "https://records.manateeclerk.com/OfficialRecords/Search/InstrumentType/16/2026-06-01/2026-06-13/1/50"
+          ],
+          "date_range": [
+            "2026-06-10",
+            "2026-06-10"
+          ]
+        }
+      ],
+      "signal_types": [
+        "Construction Lien"
+      ],
+      "parcel_resolution_status": "UNRESOLVED",
+      "enrichment_status": "UNENRICHED",
+      "confidence": "Possible",
+      "review_reason": null,
+      "filer_entity": null,
+      "source_ids": [
+        "clerk_official_records"
+      ],
+      "evidence_count": 5,
+      "lead_status": "APPROVED_FOR_DASHBOARD"
+    },
+    {
       "lead_id": "lead_806a11fae93b",
       "owner_name": "STAHLMANN MATTHEW",
       "owner_type": "INDIVIDUAL",
@@ -20887,6 +21478,48 @@
       "lead_status": "APPROVED_FOR_DASHBOARD"
     },
     {
+      "lead_id": "lead_b0f6490b80ae",
+      "owner_name": "STINGOC LLC",
+      "owner_type": "ENTITY",
+      "primary_owner": "STINGOC LLC",
+      "additional_owners": [],
+      "parcel_id": null,
+      "situs_address": null,
+      "just_value": null,
+      "mailing": null,
+      "tax_due": null,
+      "year_built": null,
+      "signals": [
+        {
+          "type": "Construction Lien",
+          "count": 1,
+          "sources": [
+            "clerk_official_records"
+          ],
+          "proof_urls": [
+            "https://records.manateeclerk.com/OfficialRecords/Search/InstrumentType/16/2026-06-01/2026-06-13/1/50"
+          ],
+          "date_range": [
+            "2026-06-10",
+            "2026-06-10"
+          ]
+        }
+      ],
+      "signal_types": [
+        "Construction Lien"
+      ],
+      "parcel_resolution_status": "UNRESOLVED",
+      "enrichment_status": "UNENRICHED",
+      "confidence": "Possible",
+      "review_reason": null,
+      "filer_entity": "TERRACE I AT LAKEWOOD NATIONAL CONDOMINIUM ASSOCIATION INC",
+      "source_ids": [
+        "clerk_official_records"
+      ],
+      "evidence_count": 5,
+      "lead_status": "APPROVED_FOR_DASHBOARD"
+    },
+    {
       "lead_id": "lead_7990e4f2ed3c",
       "owner_name": "STONE YASUKO Y",
       "owner_type": "INDIVIDUAL",
@@ -20922,6 +21555,48 @@
       "confidence": "Possible",
       "review_reason": null,
       "filer_entity": null,
+      "source_ids": [
+        "clerk_official_records"
+      ],
+      "evidence_count": 5,
+      "lead_status": "APPROVED_FOR_DASHBOARD"
+    },
+    {
+      "lead_id": "lead_32efbddf6d7e",
+      "owner_name": "TATE BRIAN K",
+      "owner_type": "INDIVIDUAL",
+      "primary_owner": "TATE BRIAN K",
+      "additional_owners": [],
+      "parcel_id": null,
+      "situs_address": null,
+      "just_value": null,
+      "mailing": null,
+      "tax_due": null,
+      "year_built": null,
+      "signals": [
+        {
+          "type": "Construction Lien",
+          "count": 1,
+          "sources": [
+            "clerk_official_records"
+          ],
+          "proof_urls": [
+            "https://records.manateeclerk.com/OfficialRecords/Search/InstrumentType/16/2026-06-01/2026-06-13/1/50"
+          ],
+          "date_range": [
+            "2026-06-10",
+            "2026-06-10"
+          ]
+        }
+      ],
+      "signal_types": [
+        "Construction Lien"
+      ],
+      "parcel_resolution_status": "UNRESOLVED",
+      "enrichment_status": "UNENRICHED",
+      "confidence": "Possible",
+      "review_reason": null,
+      "filer_entity": "SUGAR MILL LAKES HOMEOWNERS ASSOCIATION INC",
       "source_ids": [
         "clerk_official_records"
       ],
@@ -21517,48 +22192,6 @@
       "lead_status": "REVIEW_REQUIRED"
     },
     {
-      "lead_id": "lead_15af618eea5d",
-      "owner_name": "CONSTRUCTION_LIEN against unidentified party",
-      "owner_type": "UNKNOWN",
-      "primary_owner": "CONSTRUCTION_LIEN against unidentified party",
-      "additional_owners": [],
-      "parcel_id": null,
-      "situs_address": null,
-      "just_value": null,
-      "mailing": null,
-      "tax_due": null,
-      "year_built": null,
-      "signals": [
-        {
-          "type": "Construction Lien",
-          "count": 1,
-          "sources": [
-            "clerk_official_records"
-          ],
-          "proof_urls": [
-            "https://records.manateeclerk.com/OfficialRecords/Search/InstrumentType/16/2026-06-01/2026-06-13/1/50"
-          ],
-          "date_range": [
-            "2026-06-10",
-            "2026-06-10"
-          ]
-        }
-      ],
-      "signal_types": [
-        "Construction Lien"
-      ],
-      "parcel_resolution_status": "REVIEW_REQUIRED",
-      "enrichment_status": "UNENRICHED",
-      "confidence": "Confirmed",
-      "review_reason": "Clerk index row carries no named debtor (filer/submitter 'COURTS' only); debtor party is in the document image https://records.manateeclerk.com/OfficialRecords/DisplayInstrument/5321122 \u2014 OCR or court-case join required.",
-      "filer_entity": null,
-      "source_ids": [
-        "clerk_official_records"
-      ],
-      "evidence_count": 4,
-      "lead_status": "REVIEW_REQUIRED"
-    },
-    {
       "lead_id": "lead_3029b643953f",
       "owner_name": "CONSTRUCTION_LIEN against unidentified party",
       "owner_type": "UNKNOWN",
@@ -21636,90 +22269,6 @@
       "confidence": "Confirmed",
       "review_reason": "Clerk index row carries no named debtor (filer/submitter 'SIMPLIFILE' only); debtor party is in the document image https://records.manateeclerk.com/OfficialRecords/DisplayInstrument/5321638 \u2014 OCR or court-case join required.",
       "filer_entity": "SIMPLIFILE",
-      "source_ids": [
-        "clerk_official_records"
-      ],
-      "evidence_count": 4,
-      "lead_status": "REVIEW_REQUIRED"
-    },
-    {
-      "lead_id": "lead_5130054c5b49",
-      "owner_name": "CONSTRUCTION_LIEN against unidentified party",
-      "owner_type": "UNKNOWN",
-      "primary_owner": "CONSTRUCTION_LIEN against unidentified party",
-      "additional_owners": [],
-      "parcel_id": null,
-      "situs_address": null,
-      "just_value": null,
-      "mailing": null,
-      "tax_due": null,
-      "year_built": null,
-      "signals": [
-        {
-          "type": "Construction Lien",
-          "count": 1,
-          "sources": [
-            "clerk_official_records"
-          ],
-          "proof_urls": [
-            "https://records.manateeclerk.com/OfficialRecords/Search/InstrumentType/16/2026-06-01/2026-06-13/1/50"
-          ],
-          "date_range": [
-            "2026-06-10",
-            "2026-06-10"
-          ]
-        }
-      ],
-      "signal_types": [
-        "Construction Lien"
-      ],
-      "parcel_resolution_status": "REVIEW_REQUIRED",
-      "enrichment_status": "UNENRICHED",
-      "confidence": "Confirmed",
-      "review_reason": "Clerk index row carries no named debtor (filer/submitter 'SIMPLIFILE' only); debtor party is in the document image https://records.manateeclerk.com/OfficialRecords/DisplayInstrument/5321184 \u2014 OCR or court-case join required.",
-      "filer_entity": "SIMPLIFILE",
-      "source_ids": [
-        "clerk_official_records"
-      ],
-      "evidence_count": 4,
-      "lead_status": "REVIEW_REQUIRED"
-    },
-    {
-      "lead_id": "lead_67418ddef28b",
-      "owner_name": "CONSTRUCTION_LIEN against unidentified party",
-      "owner_type": "UNKNOWN",
-      "primary_owner": "CONSTRUCTION_LIEN against unidentified party",
-      "additional_owners": [],
-      "parcel_id": null,
-      "situs_address": null,
-      "just_value": null,
-      "mailing": null,
-      "tax_due": null,
-      "year_built": null,
-      "signals": [
-        {
-          "type": "Construction Lien",
-          "count": 1,
-          "sources": [
-            "clerk_official_records"
-          ],
-          "proof_urls": [
-            "https://records.manateeclerk.com/OfficialRecords/Search/InstrumentType/16/2026-06-01/2026-06-13/1/50"
-          ],
-          "date_range": [
-            "2026-06-10",
-            "2026-06-10"
-          ]
-        }
-      ],
-      "signal_types": [
-        "Construction Lien"
-      ],
-      "parcel_resolution_status": "REVIEW_REQUIRED",
-      "enrichment_status": "UNENRICHED",
-      "confidence": "Confirmed",
-      "review_reason": "Clerk index row carries no named debtor (filer/submitter 'COURTS' only); debtor party is in the document image https://records.manateeclerk.com/OfficialRecords/DisplayInstrument/5321124 \u2014 OCR or court-case join required.",
-      "filer_entity": null,
       "source_ids": [
         "clerk_official_records"
       ],
@@ -21811,48 +22360,6 @@
       "lead_status": "REVIEW_REQUIRED"
     },
     {
-      "lead_id": "lead_cf7681153b68",
-      "owner_name": "CONSTRUCTION_LIEN against unidentified party",
-      "owner_type": "UNKNOWN",
-      "primary_owner": "CONSTRUCTION_LIEN against unidentified party",
-      "additional_owners": [],
-      "parcel_id": null,
-      "situs_address": null,
-      "just_value": null,
-      "mailing": null,
-      "tax_due": null,
-      "year_built": null,
-      "signals": [
-        {
-          "type": "Construction Lien",
-          "count": 1,
-          "sources": [
-            "clerk_official_records"
-          ],
-          "proof_urls": [
-            "https://records.manateeclerk.com/OfficialRecords/Search/InstrumentType/16/2026-06-01/2026-06-13/1/50"
-          ],
-          "date_range": [
-            "2026-06-10",
-            "2026-06-10"
-          ]
-        }
-      ],
-      "signal_types": [
-        "Construction Lien"
-      ],
-      "parcel_resolution_status": "REVIEW_REQUIRED",
-      "enrichment_status": "UNENRICHED",
-      "confidence": "Confirmed",
-      "review_reason": "Clerk index row carries no named debtor (filer/submitter 'COURTS' only); debtor party is in the document image https://records.manateeclerk.com/OfficialRecords/DisplayInstrument/5321123 \u2014 OCR or court-case join required.",
-      "filer_entity": null,
-      "source_ids": [
-        "clerk_official_records"
-      ],
-      "evidence_count": 4,
-      "lead_status": "REVIEW_REQUIRED"
-    },
-    {
       "lead_id": "lead_d9a4db242190",
       "owner_name": "CONSTRUCTION_LIEN against unidentified party",
       "owner_type": "UNKNOWN",
@@ -21888,48 +22395,6 @@
       "confidence": "Confirmed",
       "review_reason": "Clerk index row carries no named debtor (filer/submitter 'EPN' only); debtor party is in the document image https://records.manateeclerk.com/OfficialRecords/DisplayInstrument/5322043 \u2014 OCR or court-case join required.",
       "filer_entity": "EPN",
-      "source_ids": [
-        "clerk_official_records"
-      ],
-      "evidence_count": 4,
-      "lead_status": "REVIEW_REQUIRED"
-    },
-    {
-      "lead_id": "lead_dde65374042f",
-      "owner_name": "CONSTRUCTION_LIEN against unidentified party",
-      "owner_type": "UNKNOWN",
-      "primary_owner": "CONSTRUCTION_LIEN against unidentified party",
-      "additional_owners": [],
-      "parcel_id": null,
-      "situs_address": null,
-      "just_value": null,
-      "mailing": null,
-      "tax_due": null,
-      "year_built": null,
-      "signals": [
-        {
-          "type": "Construction Lien",
-          "count": 1,
-          "sources": [
-            "clerk_official_records"
-          ],
-          "proof_urls": [
-            "https://records.manateeclerk.com/OfficialRecords/Search/InstrumentType/16/2026-06-01/2026-06-13/1/50"
-          ],
-          "date_range": [
-            "2026-06-10",
-            "2026-06-10"
-          ]
-        }
-      ],
-      "signal_types": [
-        "Construction Lien"
-      ],
-      "parcel_resolution_status": "REVIEW_REQUIRED",
-      "enrichment_status": "UNENRICHED",
-      "confidence": "Confirmed",
-      "review_reason": "Clerk index row carries no named debtor (filer/submitter 'SIMPLIFILE' only); debtor party is in the document image https://records.manateeclerk.com/OfficialRecords/DisplayInstrument/5321207 \u2014 OCR or court-case join required.",
-      "filer_entity": "SIMPLIFILE",
       "source_ids": [
         "clerk_official_records"
       ],
@@ -21979,12 +22444,12 @@
       "lead_status": "REVIEW_REQUIRED"
     },
     {
-      "lead_id": "lead_faf065bf9063",
-      "owner_name": "CONSTRUCTION_LIEN against unidentified party",
+      "lead_id": "lead_9886449d5cce",
+      "owner_name": "FINAL_JUDGMENT_OF_FORECLOSURE against unidentified party",
       "owner_type": "UNKNOWN",
-      "primary_owner": "CONSTRUCTION_LIEN against unidentified party",
+      "primary_owner": "FINAL_JUDGMENT_OF_FORECLOSURE against unidentified party",
       "additional_owners": [],
-      "parcel_id": null,
+      "parcel_id": "P",
       "situs_address": null,
       "just_value": null,
       "mailing": null,
@@ -21992,72 +22457,30 @@
       "year_built": null,
       "signals": [
         {
-          "type": "Construction Lien",
+          "type": "Foreclosure",
           "count": 1,
           "sources": [
-            "clerk_official_records"
+            "sheriff_sales"
           ],
           "proof_urls": [
-            "https://records.manateeclerk.com/OfficialRecords/Search/InstrumentType/16/2026-06-01/2026-06-13/1/50"
+            "https://manatee.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=06/24/2026"
           ],
           "date_range": [
-            "2026-06-10",
-            "2026-06-10"
+            "2026-06-24",
+            "2026-06-24"
           ]
         }
       ],
       "signal_types": [
-        "Construction Lien"
+        "Foreclosure"
       ],
       "parcel_resolution_status": "REVIEW_REQUIRED",
       "enrichment_status": "UNENRICHED",
       "confidence": "Confirmed",
-      "review_reason": "Clerk index row carries no named debtor (filer/submitter 'COURTS' only); debtor party is in the document image https://records.manateeclerk.com/OfficialRecords/DisplayInstrument/5321121 \u2014 OCR or court-case join required.",
+      "review_reason": "PAO enrichment returned no parcel match; owner unresolved.",
       "filer_entity": null,
       "source_ids": [
-        "clerk_official_records"
-      ],
-      "evidence_count": 4,
-      "lead_status": "REVIEW_REQUIRED"
-    },
-    {
-      "lead_id": "lead_fb57aadb3237",
-      "owner_name": "CONSTRUCTION_LIEN against unidentified party",
-      "owner_type": "UNKNOWN",
-      "primary_owner": "CONSTRUCTION_LIEN against unidentified party",
-      "additional_owners": [],
-      "parcel_id": null,
-      "situs_address": null,
-      "just_value": null,
-      "mailing": null,
-      "tax_due": null,
-      "year_built": null,
-      "signals": [
-        {
-          "type": "Construction Lien",
-          "count": 1,
-          "sources": [
-            "clerk_official_records"
-          ],
-          "proof_urls": [
-            "https://records.manateeclerk.com/OfficialRecords/Search/InstrumentType/16/2026-06-01/2026-06-13/1/50"
-          ],
-          "date_range": [
-            "2026-06-10",
-            "2026-06-10"
-          ]
-        }
-      ],
-      "signal_types": [
-        "Construction Lien"
-      ],
-      "parcel_resolution_status": "REVIEW_REQUIRED",
-      "enrichment_status": "UNENRICHED",
-      "confidence": "Confirmed",
-      "review_reason": "Clerk index row carries no named debtor (filer/submitter 'SIMPLIFILE' only); debtor party is in the document image https://records.manateeclerk.com/OfficialRecords/DisplayInstrument/5321103 \u2014 OCR or court-case join required.",
-      "filer_entity": "SIMPLIFILE",
-      "source_ids": [
-        "clerk_official_records"
+        "sheriff_sales"
       ],
       "evidence_count": 4,
       "lead_status": "REVIEW_REQUIRED"
@@ -23484,48 +23907,6 @@
       "confidence": "Confirmed",
       "review_reason": "Clerk index row carries no named debtor (filer/submitter 'FROM COURTS' only); debtor party is in the document image https://records.manateeclerk.com/OfficialRecords/DisplayInstrument/5321600 \u2014 OCR or court-case join required.",
       "filer_entity": "FROM COURTS",
-      "source_ids": [
-        "clerk_official_records"
-      ],
-      "evidence_count": 4,
-      "lead_status": "REVIEW_REQUIRED"
-    },
-    {
-      "lead_id": "lead_315e58f3cc36",
-      "owner_name": "JUDGMENT_LIEN against unidentified party",
-      "owner_type": "UNKNOWN",
-      "primary_owner": "JUDGMENT_LIEN against unidentified party",
-      "additional_owners": [],
-      "parcel_id": null,
-      "situs_address": null,
-      "just_value": null,
-      "mailing": null,
-      "tax_due": null,
-      "year_built": null,
-      "signals": [
-        {
-          "type": "Civil Judgment",
-          "count": 1,
-          "sources": [
-            "clerk_official_records"
-          ],
-          "proof_urls": [
-            "https://records.manateeclerk.com/OfficialRecords/Search/InstrumentType/7/2026-06-01/2026-06-13/1/50"
-          ],
-          "date_range": [
-            "2026-06-09",
-            "2026-06-09"
-          ]
-        }
-      ],
-      "signal_types": [
-        "Civil Judgment"
-      ],
-      "parcel_resolution_status": "REVIEW_REQUIRED",
-      "enrichment_status": "UNENRICHED",
-      "confidence": "Confirmed",
-      "review_reason": "Clerk index row carries no named debtor (filer/submitter 'COURTS' only); debtor party is in the document image https://records.manateeclerk.com/OfficialRecords/DisplayInstrument/5320648 \u2014 OCR or court-case join required.",
-      "filer_entity": null,
       "source_ids": [
         "clerk_official_records"
       ],
@@ -28195,48 +28576,6 @@
       "lead_status": "REVIEW_REQUIRED"
     },
     {
-      "lead_id": "lead_e34a289a5932",
-      "owner_name": "JUDGMENT_LIEN against unidentified party",
-      "owner_type": "UNKNOWN",
-      "primary_owner": "JUDGMENT_LIEN against unidentified party",
-      "additional_owners": [],
-      "parcel_id": null,
-      "situs_address": null,
-      "just_value": null,
-      "mailing": null,
-      "tax_due": null,
-      "year_built": null,
-      "signals": [
-        {
-          "type": "Civil Judgment",
-          "count": 1,
-          "sources": [
-            "clerk_official_records"
-          ],
-          "proof_urls": [
-            "https://records.manateeclerk.com/OfficialRecords/Search/InstrumentType/7/2026-06-01/2026-06-13/1/50"
-          ],
-          "date_range": [
-            "2026-06-09",
-            "2026-06-09"
-          ]
-        }
-      ],
-      "signal_types": [
-        "Civil Judgment"
-      ],
-      "parcel_resolution_status": "REVIEW_REQUIRED",
-      "enrichment_status": "UNENRICHED",
-      "confidence": "Confirmed",
-      "review_reason": "Clerk index row carries no named debtor (filer/submitter 'SIMPLIFILE' only); debtor party is in the document image https://records.manateeclerk.com/OfficialRecords/DisplayInstrument/5320948 \u2014 OCR or court-case join required.",
-      "filer_entity": "SIMPLIFILE",
-      "source_ids": [
-        "clerk_official_records"
-      ],
-      "evidence_count": 4,
-      "lead_status": "REVIEW_REQUIRED"
-    },
-    {
       "lead_id": "lead_ed930963978d",
       "owner_name": "JUDGMENT_LIEN against unidentified party",
       "owner_type": "UNKNOWN",
@@ -28733,90 +29072,6 @@
       "enrichment_status": "UNENRICHED",
       "confidence": "Confirmed",
       "review_reason": "Clerk index row carries no named debtor (filer/submitter 'FROM COURTS' only); debtor party is in the document image https://records.manateeclerk.com/OfficialRecords/DisplayInstrument/5321505 \u2014 OCR or court-case join required.",
-      "filer_entity": "FROM COURTS",
-      "source_ids": [
-        "clerk_official_records"
-      ],
-      "evidence_count": 4,
-      "lead_status": "REVIEW_REQUIRED"
-    },
-    {
-      "lead_id": "lead_15c7e5b7e669",
-      "owner_name": "LIS_PENDENS against unidentified party",
-      "owner_type": "UNKNOWN",
-      "primary_owner": "LIS_PENDENS against unidentified party",
-      "additional_owners": [],
-      "parcel_id": null,
-      "situs_address": null,
-      "just_value": null,
-      "mailing": null,
-      "tax_due": null,
-      "year_built": null,
-      "signals": [
-        {
-          "type": "Lis Pendens",
-          "count": 1,
-          "sources": [
-            "clerk_official_records"
-          ],
-          "proof_urls": [
-            "https://records.manateeclerk.com/OfficialRecords/Search/InstrumentType/17/2026-06-01/2026-06-13/1/50"
-          ],
-          "date_range": [
-            "2026-06-09",
-            "2026-06-09"
-          ]
-        }
-      ],
-      "signal_types": [
-        "Lis Pendens"
-      ],
-      "parcel_resolution_status": "REVIEW_REQUIRED",
-      "enrichment_status": "UNENRICHED",
-      "confidence": "Confirmed",
-      "review_reason": "Clerk index row carries no named debtor (filer/submitter 'FROM COURTS' only); debtor party is in the document image https://records.manateeclerk.com/OfficialRecords/DisplayInstrument/5320596 \u2014 OCR or court-case join required.",
-      "filer_entity": "FROM COURTS",
-      "source_ids": [
-        "clerk_official_records"
-      ],
-      "evidence_count": 4,
-      "lead_status": "REVIEW_REQUIRED"
-    },
-    {
-      "lead_id": "lead_162794f92aad",
-      "owner_name": "LIS_PENDENS against unidentified party",
-      "owner_type": "UNKNOWN",
-      "primary_owner": "LIS_PENDENS against unidentified party",
-      "additional_owners": [],
-      "parcel_id": null,
-      "situs_address": null,
-      "just_value": null,
-      "mailing": null,
-      "tax_due": null,
-      "year_built": null,
-      "signals": [
-        {
-          "type": "Lis Pendens",
-          "count": 1,
-          "sources": [
-            "clerk_official_records"
-          ],
-          "proof_urls": [
-            "https://records.manateeclerk.com/OfficialRecords/Search/InstrumentType/17/2026-06-01/2026-06-13/1/50"
-          ],
-          "date_range": [
-            "2026-06-09",
-            "2026-06-09"
-          ]
-        }
-      ],
-      "signal_types": [
-        "Lis Pendens"
-      ],
-      "parcel_resolution_status": "REVIEW_REQUIRED",
-      "enrichment_status": "UNENRICHED",
-      "confidence": "Confirmed",
-      "review_reason": "Clerk index row carries no named debtor (filer/submitter 'FROM COURTS' only); debtor party is in the document image https://records.manateeclerk.com/OfficialRecords/DisplayInstrument/5320624 \u2014 OCR or court-case join required.",
       "filer_entity": "FROM COURTS",
       "source_ids": [
         "clerk_official_records"
