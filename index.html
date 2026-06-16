@@ -1,0 +1,78 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Manatee County, FL — Distress Lead Intelligence</title>
+<style>
+:root{--bg:#0F172A;--accent:#3B82F6;--ok:#16a34a;--warn:#d97706;--rev:#dc2626}
+*{box-sizing:border-box}body{margin:0;font:14px/1.4 system-ui,Segoe UI,Arial;background:#f1f5f9;color:#0f172a}
+header{background:var(--bg);color:#fff;padding:14px 20px}header h1{margin:0;font-size:18px}header .sub{opacity:.7;font-size:12px}
+.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:12px 20px;background:#fff;border-bottom:1px solid #e2e8f0;position:sticky;top:0;z-index:5}
+.bar select,.bar input{padding:6px 8px;border:1px solid #cbd5e1;border-radius:6px}
+.stats{display:flex;gap:8px;flex-wrap:wrap;padding:10px 20px}
+.stat{background:#fff;border:1px solid #e2e8f0;border-radius:8px;padding:8px 12px;font-size:12px}
+.stat b{display:block;font-size:18px}
+table{width:100%;border-collapse:collapse;background:#fff}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid #eef2f7;vertical-align:top}
+th{position:sticky;top:56px;background:#f8fafc;font-size:12px;cursor:pointer}
+.chip{display:inline-block;padding:2px 7px;border-radius:999px;font-size:11px;margin:1px;background:#e0e7ff;color:#3730a3}
+.badge{padding:2px 7px;border-radius:6px;font-size:11px;font-weight:600}
+.RESOLVED{background:#dcfce7;color:#166534}.UNRESOLVED{background:#fef9c3;color:#854d0e}.REVIEW_REQUIRED{background:#fee2e2;color:#991b1b}
+.Confirmed{color:#166534}.Possible{color:#854d0e}.Unknown{color:#64748b}
+.op{display:none}body.operator .op{display:table-cell}body.operator .oph{display:table-cell}
+.muted{color:#64748b}a{color:var(--accent)}
+.count{background:var(--accent);color:#fff;border-radius:999px;padding:0 6px;font-size:10px;margin-left:3px}
+</style></head><body>
+<header><h1>Manatee County, FL — Distress Lead Intelligence</h1><div class="sub" id="sub"></div></header>
+<div class="bar">
+ <label>View <select id="view"><option value="client">Client</option><option value="operator">Operator</option></select></label>
+ <label>Signal <select id="fsig"><option value="">All</option></select></label>
+ <label>Status <select id="fres"><option value="">All</option><option>RESOLVED</option><option>UNRESOLVED</option><option>REVIEW_REQUIRED</option></select></label>
+ <label>Confidence <select id="fconf"><option value="">All</option><option>Confirmed</option><option>Possible</option><option>Unknown</option></select></label>
+ <input id="q" placeholder="search owner / address / parcel">
+ <span id="shown" class="muted"></span>
+</div>
+<div class="stats" id="stats"></div>
+<table id="tbl"><thead><tr>
+ <th data-k="owner_name">Owner</th><th data-k="signal_types">Signals</th><th data-k="situs_address">Property</th>
+ <th data-k="just_value">Just Value</th><th data-k="parcel_resolution_status">Status</th><th data-k="confidence">Conf.</th>
+ <th class="oph op">Parcel</th><th class="oph op">Mailing / Contact</th><th class="oph op">Filer</th><th class="oph op">Review</th><th class="oph op">Proof</th>
+</tr></thead><tbody id="rows"></tbody></table>
+<script>
+let DATA=null, sortK="parcel_resolution_status", sortAsc=true;
+fetch('data/leads.json?t='+Date.now()).then(r=>r.json()).then(d=>{DATA=d;init()});
+function money(v){return v==null?'<span class=muted>—</span>':'$'+Number(v).toLocaleString()}
+function esc(s){return (s==null?'':String(s)).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))}
+function init(){
+ document.getElementById('sub').textContent=DATA.county+' · '+DATA.summary.total_leads+' leads · '+DATA.summary.callable_now+' callable now · generated '+DATA.generated_at+' · '+DATA.framework;
+ const s=DATA.summary, st=document.getElementById('stats');
+ st.innerHTML=[['Total',s.total_leads],['Callable now',s.callable_now],['Confirmed',s.by_confidence.Confirmed||0],['Review',s.by_resolution.REVIEW_REQUIRED||0]].map(x=>`<div class=stat><b>${x[1]}</b>${x[0]}</div>`).join('')
+  + Object.entries(s.by_signal).sort((a,b)=>b[1]-a[1]).map(x=>`<div class=stat><b>${x[1]}</b>${x[0]}</div>`).join('');
+ const fs=document.getElementById('fsig'); Object.keys(s.by_signal).sort().forEach(t=>fs.innerHTML+=`<option>${t}</option>`);
+ document.getElementById('view').onchange=e=>{document.body.classList.toggle('operator',e.target.value=='operator');};
+ ['fsig','fres','fconf','q'].forEach(id=>document.getElementById(id).addEventListener('input',render));
+ document.querySelectorAll('th[data-k]').forEach(th=>th.onclick=()=>{const k=th.dataset.k;sortAsc=(sortK==k)?!sortAsc:true;sortK=k;render();});
+ render();
+}
+function render(){
+ const sig=fsig.value,res=fres.value,conf=fconf.value,q=document.getElementById('q').value.toLowerCase();
+ let rows=DATA.leads.filter(l=>(!sig||l.signal_types.includes(sig))&&(!res||l.parcel_resolution_status==res)&&(!conf||l.confidence==conf)
+   &&(!q||(l.owner_name+' '+(l.situs_address||'')+' '+(l.parcel_id||'')).toLowerCase().includes(q)));
+ rows.sort((a,b)=>{let x=a[sortK],y=b[sortK];x=Array.isArray(x)?x.join():x;y=Array.isArray(y)?y.join():y;x=x==null?'':x;y=y==null?'':y;return (x>y?1:x<y?-1:0)*(sortAsc?1:-1)});
+ document.getElementById('shown').textContent=rows.length+' shown';
+ document.getElementById('rows').innerHTML=rows.map(l=>{
+  const chips=l.signals.map(s=>`<span class=chip>${esc(s.type)}${s.count>1?`<span class=count>${s.count}</span>`:''}</span>`).join(' ');
+  const proof=l.signals.flatMap(s=>s.proof_urls).slice(0,3).map(u=>`<a href="${esc(u)}" target=_blank rel=noopener>src</a>`).join(' ');
+  const own=esc(l.owner_name)+(l.additional_owners&&l.additional_owners.length?` <span class=muted>+${l.additional_owners.length}</span>`:'');
+  return `<tr>
+   <td><b>${own}</b><div class=muted>${esc(l.owner_type)}</div></td>
+   <td>${chips}</td>
+   <td>${esc(l.situs_address||'')||'<span class=muted>—</span>'}</td>
+   <td>${money(l.just_value)}</td>
+   <td><span class="badge ${l.parcel_resolution_status}">${l.parcel_resolution_status}</span> <span class=muted>${l.enrichment_status=='ENRICHED'?'·enriched':''}</span></td>
+   <td class="${l.confidence}">${l.confidence}</td>
+   <td class="op">${esc(l.parcel_id||'')}</td>
+   <td class="op">${esc(l.mailing||'')}${l.tax_due?`<div class=muted>tax due $${esc(l.tax_due)}</div>`:''}</td>
+   <td class="op muted">${esc(l.filer_entity||'')}</td>
+   <td class="op muted">${esc(l.review_reason||'')}</td>
+   <td class="op">${proof} <span class=muted>(${l.evidence_count} ev)</span></td>
+  </tr>`}).join('');
+}
+</script></body></html>
